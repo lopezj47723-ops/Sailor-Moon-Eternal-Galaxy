@@ -1,25 +1,24 @@
-# Moonlight Library ✦ Sailor Moon
+# Sailor Moon | Archivo Lunar
 
-Sitio web fan-made para proyecto escolar, en español. Estética pastel/lunar, diseño adaptable a móvil y escritorio.
+Pequeña página de consulta para un proyecto escolar sobre Sailor Moon. La idea visual es la de una revista/fanzine: papel cálido, títulos editoriales, tarjetas sencillas y acentos rosa viejo y lila.
 
-## Contenido
-- Inicio editorial con identidad visual pastel.
-- Directorio de Sailor Senshi con filtros por grupo y búsqueda.
-- Personajes importantes, antagonistas y sagas.
-- Vista general del manga, anime clásico, películas, Crystal, Eternal, Cosmos, live-action y musicales.
-- Mini quiz interactivo de 5 preguntas.
-- Navegación móvil y botón para volver arriba.
-- Enlaces a fuentes oficiales para ver información e imágenes de referencia.
+## Archivos
+- `index.html`: estructura y secciones.
+- `styles.css`: diseño, colores y adaptación para móvil.
+- `script.js`: fichas, filtros, contenido de secciones y cuestionario.
 
-## Cómo abrir
-1. Descomprime el ZIP.
-2. Abre `index.html` en tu navegador.
-3. Para publicarlo en GitHub Pages, sube los cuatro archivos a la raíz del repositorio.
+## Para abrir
+Descomprime la carpeta y abre `index.html` en Chrome, Firefox o Edge. No necesita instalar nada.
 
-## Fuentes para investigar y verificar
+## Para subir a GitHub Pages
+1. Crea un repositorio.
+2. Sube los cuatro archivos a la raíz.
+3. Ve a Settings → Pages y elige la rama principal y la carpeta `/root`.
+4. Guarda y espera el enlace de publicación.
+
+## Fuentes de consulta
 - Sailor Moon Official: https://sailormoon-official.com/
 - Toei Animation: https://www.toei-animation.com/catalog/sailor-moon/
 - VIZ Media: https://www.viz.com/sailormoon
 
-## Nota
-Proyecto escolar y fan-made sin fines comerciales. Sailor Moon, sus personajes y marcas son propiedad de sus respectivos titulares. Las imágenes/ilustraciones oficiales no se redistribuyen en este paquete; los enlaces permiten consultar referencias externas.
+Este es un trabajo escolar hecho por fans y sin fines comerciales. Los personajes, nombres y marcas pertenecen a sus titulares. Las imágenes oficiales no se copian dentro del ZIP; se incluyen enlaces para consultar material oficial.
